@@ -1,0 +1,20 @@
+{
+  "name": "psycopg",
+  "package": "psycopg",
+  "version": "1.0.0",
+  "title": "مكتبة psycopg — قاعدة PostgreSQL للغة APL",
+  "description": "قاعدة PostgreSQL. كلمات عربية للغة APL تلف حزمة psycopg.",
+  "entry": "psycopg_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "psycopg"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "psycopg"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-psycopg"
+}
